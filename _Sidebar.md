@@ -1,1 +1,18 @@
-Welcome to the fuguo wiki!
+- 协作安排
+- 项目成果
+   - 视频地址
+   - 视频脚本
+   - 路演材料
+   - 路演 QA 材料
+- 项目公示[https://github.com/AIWriter/Writer005/issues/162](https://github.com/AIWriter/Writer005/issues/162)
+- 创意汇总
+- 参考资料
+- 讨论纪要
+   - 171222 故事
+   - 171227 视频
+- 醉点记录
+- 项目复盘
+   - 付婧
+   - 李俊雅
+   - 宋润泉
+
