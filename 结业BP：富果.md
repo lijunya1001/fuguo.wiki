@@ -4,7 +4,7 @@
    - 视频脚本
    - 路演材料
    - 路演 QA 材料
-- 项目公示[https://github.com/AIWriter/Writer005/issues/162](https://github.com/AIWriter/Writer005/issues/162)
+- [结业公示](https://github.com/AIWriter/Writer005/issues/162](https://github.com/AIWriter/Writer005/issues/162)
 - 创意汇总
 - 参考资料
 - 讨论纪要
