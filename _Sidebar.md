@@ -2,9 +2,9 @@
 - **项目成果**
    - **[视频地址](InofVedio)**
    - **[视频脚本](InfoVedioTex)**
-   - ** [路演材料](InfoShow)**
+   - **[路演材料](InfoShow)**
    - **[路演 QA 材料](InfoShowQA)**
-- **[项目公示](https://github.com/AIWriter/Writer005/issues/162](https://github.com/AIWriter/Writer005/issues/162)**
+- **项目公示
 - **[创意汇总](InfoProjectIdea)**
 - **[参考资料](IndexReference)**
 - **讨论纪要**
