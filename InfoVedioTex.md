@@ -2,10 +2,10 @@
 
 视频脚本几经迭代，在2018年元旦才形成终版。下面是历次版本的记录
 
-- 180101：富果-吃出你的卓越人生
-- 171227：吃富果，品味酸甜人生
-- 171226：我的故事
-- 171225：爸爸种苹果的励志故事
+- 180101：[富果，吃出你的卓越人生](https://github.com/lijunya1001/fuguo/wiki/InfoVedioTex#180101%E5%AF%8C%E6%9E%9C-%E5%90%83%E5%87%BA%E4%BD%A0%E7%9A%84%E5%8D%93%E8%B6%8A%E4%BA%BA%E7%94%9F)
+- 171227：[吃富果，品味酸甜人生](https://github.com/lijunya1001/fuguo/wiki/InfoVedioTex#171228%E5%AF%8C%E6%9E%9C https://github.com/lijunya1001/fuguo/wiki/InfoVedioTex#171227%E5%90%83%E5%AF%8C%E6%9E%9C%E5%93%81%E5%91%B3%E9%85%B8%E7%94%9C%E4%BA%BA%E7%94%9F%E6%9D%8E%E4%BF%8A%E9%9B%85)
+- 171226：[我的故事](https://github.com/lijunya1001/fuguo/wiki/InfoVedioTex#171226%E6%88%91%E7%9A%84%E6%95%85%E4%BA%8B%E5%AE%8B%E6%B6%A6%E6%B3%89)
+- 171225：[爸爸种苹果的励志故事](https://github.com/lijunya1001/fuguo/wiki/InfoVedioTex#171225%E7%88%B8%E7%88%B8%E7%A7%8D%E8%8B%B9%E6%9E%9C%E7%9A%84%E5%8A%B1%E5%BF%97%E6%95%85%E4%BA%8B-%E6%9D%8E%E4%BF%8A%E9%9B%85%E4%BB%98%E5%A9%A7)
 
 ---
 
@@ -198,4 +198,4 @@
 - 171226 李俊雅更新宋润泉版本：视角转换为苹果自述
 - 171227 李俊雅更新复杂故事：增加「你」的故事
 - 171228 李俊雅更新最小故事：删减复杂故事，重回最小故事
-- 180101 李俊雅更新终版脚本：把重心放在冲突和解决的过程
+- 180101 李俊雅更新终版脚本：把重心放在冲突和解决的过程；增补顶部链接。
