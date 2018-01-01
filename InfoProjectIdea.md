@@ -2,12 +2,13 @@
 
 《富果》的创意迭代过程记录如下：
 
-- 171231 最小故事的拆解 
+- 171231 [最小故事的拆解](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171231-%E6%9C%80%E5%B0%8F%E6%95%85%E4%BA%8B%E7%9A%84%E6%8B%86%E8%A7%A3) 
 - 171228 [BP重新返回最小故事](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171228-bp%E6%95%85%E4%BA%8B%E9%87%8D%E6%96%B0%E8%BF%94%E5%9B%9E%E6%9C%80%E5%B0%8F%E6%95%85%E4%BA%8B)
 - 171227 [BP故事调整](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171227-bp%E6%95%85%E4%BA%8B%E8%B0%83%E6%95%B4)
 - 171223 [BP创意调整](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171223-bp%E5%88%9B%E6%84%8F%E8%B0%83%E6%95%B4)
-- 171209 [三个故事的创意](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#bp%E6%80%9D%E8%B7%AF)
-- 171201 故事背景
+- 171209 [三个故事的创意](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171209-%E4%B8%89%E4%B8%AA%E6%95%85%E4%BA%8B%E7%9A%84%E5%88%9B%E6%84%8F)
+- 171201 [故事背景](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171201-%E6%95%85%E4%BA%8B%E8%83%8C%E6%99%AF)
+
 ---
  
 ## 171231 最小故事的拆解
@@ -172,4 +173,4 @@
 - 171223 李俊雅增补171201故事背景，增补171223 BP创意调整
 - 171227 李俊雅增171209三个故事，增补171227 BP故事调整
 - 171228 李俊雅增补171228调整回归最小故事
-- 180101 李俊雅增补171231最小故事拆解
+- 180101 李俊雅增补171231最小故事拆解；增补页面顶部目录
