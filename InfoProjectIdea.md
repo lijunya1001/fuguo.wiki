@@ -8,7 +8,7 @@
 - 171223 [BP创意调整](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171223-bp%E5%88%9B%E6%84%8F%E8%B0%83%E6%95%B4)
 - 171209 [三个故事的创意](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171209-%E4%B8%89%E4%B8%AA%E6%95%85%E4%BA%8B%E7%9A%84%E5%88%9B%E6%84%8F)
 - 171201 [故事背景](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#171201-%E6%95%85%E4%BA%8B%E8%83%8C%E6%99%AF)
-- 180103 故事冲突的重心调整
+- 180103 [故事冲突的中心调整](https://github.com/lijunya1001/fuguo/wiki/InfoProjectIdea#180103-%E6%95%85%E4%BA%8B%E5%86%B2%E7%AA%81%E7%9A%84%E9%87%8D%E5%BF%83%E8%B0%83%E6%95%B4)
 
 ---
  
