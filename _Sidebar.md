@@ -2,8 +2,7 @@
 - **项目成果**
    - **[视频地址](InofVedio)**
    - **[视频脚本](InfoVedioTex)**
-   - **[路演材料(待增补)](InfoShow)**
-   - **[路演 QA 材料(待增补)](InfoShowQA)**
+   - **[路演材料](InfoShow)**  
 - **[创意汇总](InfoProjectIdea)**
 - **[参考资料](IndexReference)**
 - **讨论纪要**
