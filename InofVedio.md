@@ -11,7 +11,7 @@
 - 百度云盘：[《富果，吃出你的卓越人生》](https://pan.baidu.com/play/video#video/path=%2F%E5%AF%8C%E6%9E%9CBP.avi&t=-1)
 - 腾讯视频：[《富果，吃出你的卓越人生》](https://v.qq.com/x/page/g0527p7y2fn.html)
 
-## V1.0版
+## V1.0版（171231完成）
 - 腾讯视频：[《富果》](https://v.qq.com/x/page/x0527v8znh6.html)
 
 ## ChangeLog
