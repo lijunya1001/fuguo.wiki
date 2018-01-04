@@ -1,20 +1,18 @@
 # 视频：
 
 
-V3.0版（181013迭代）
+## V3.0版（181013迭代）
 
 - 百度云盘：（待增补）
 - 腾讯视频：[《富果，吃出你的卓越人生》](https://v.qq.com/x/page/z0528l0jl03.html)
 
-V2.0版（180101迭代）
+## V2.0版（180101迭代）
 
-- 百度云盘：- 腾讯视频：
-V1.0版
+- 百度云盘：[《富果，吃出你的卓越人生》](https://pan.baidu.com/play/video#video/path=%2F%E5%AF%8C%E6%9E%9CBP.avi&t=-1)
+- 腾讯视频：[《富果，吃出你的卓越人生》](https://v.qq.com/x/page/g0527p7y2fn.html)
 
-
-1. 百度云视频：[《富果：吃出你的卓越 人生》](https://pan.baidu.com/play/video#v ideo/path=%2FWechatAIwriter005-BP-Fuguo(1).avi&t=-1)
-2. 腾讯视频：
-
+## V1.0版
+- 腾讯视频：[《富果》](https://v.qq.com/x/page/x0527v8znh6.html)
 
 ## ChangeLog
 - 180101 李俊雅创建V1.0
